@@ -49,6 +49,7 @@ Quick index of other project-scoped skills to load for deeper context on a given
 - `/mechestra` — Mechestra beat store, full project skill (local `~/.claude/skills/mechestra/SKILL.md`).
 - `/onboarding-details` — OnBoarding Hub, full functional analysis.
 - `/motion-lesson-video` — learning-video pipeline, script file to finished MP4 (local `~/.claude/skills/motion-lesson-video/`, not on GitHub).
+- `/skill-inspector` — NVIDIA SkillSpector skill: security review of an agent skill before installing it (APPROVE/CAUTION/REJECT). Local `~/.claude/skills/skill-inspector/`, from github.com/NVIDIA/skillspector @ aadffa3. The `skillspector` CLI is not installed yet (manual review fallback until then).
 
 ## Currently Learning
 
@@ -129,6 +130,7 @@ Quick index of other project-scoped skills to load for deeper context on a given
 - Keep the local memory system (project/feedback/reference memories) refreshed and organized in step with this file, same trigger, same cadence.
 
 ## Update Log
+- 2026-11-29: Installed NVIDIA's `skill-inspector` skill (SkillSpector repo, commit aadffa3) in `~/.claude/skills/skill-inspector/`; read before install: one SKILL.md, instructions only. `skillspector` Python CLI not installed yet.
 - 2026-11-16 (night): Raffaella: brand promo film "Sempre Bella" (30 s, modelled on the Dior Skin Essentials ad), built in code with HyperFrames from his own rushes (déo crème, Hermosa SPF 50, Glisse d'Or) cropped above their burned-in Arabic subtitles + embossed crest pattern, French text, silent (he adds music on Instagram). 9:16 and 16:9 MP4s in `Bureau/Raffaella/Video promo brand/`, rules in `BRAND-RULES.md`. Next: a video promoting the web app features.
 - 2026-11-16 (evening): Ascend: assistant can now run on a free model: OpenAI-compatible provider, Google Gemini by default (`AI_API_KEY`, also Groq/Ollama via `AI_BASE_URL`), V5 migration, tested against a mock server. Key added same evening, live chat works. Not committed.
 - 2026-11-16: Ascend: AI assistant page: he chats, Claude (Opus 5.5, Java SDK) reads his plan and proposes goals/projects/tasks/habits/events as a card; nothing is saved until he confirms. Confirm flow tested; live chat waits for his ANTHROPIC_API_KEY. Not committed.
