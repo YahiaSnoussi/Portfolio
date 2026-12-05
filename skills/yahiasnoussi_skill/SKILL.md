@@ -114,6 +114,8 @@ Quick index of other project-scoped skills to load for deeper context on a given
 - [ ] Create the Google OAuth client (Calendar API on, redirect http://localhost:4300/api/google/callback, himself as test user) + Gmail app password → `backend/.env`, then connect in Settings and test
 - [ ] Roadmap: split long tasks across days, recurring tasks, Outlook sync, drag and drop in the calendar, push notifications, AI weekly coach
 - [ ] Deploy (VPS + domain, `.env` from `.env.example`, `docker compose up -d --build`)
+- [ ] Ascend: commit + push the "Better Be" rename, chat history and admin area (all uncommitted)
+- [ ] Better Be promotion: set ADMIN_EMAILS to his real account on the server, post with the tracked links (Admin > Growth & links), run a first XP event (weekend sprint)
 
 ### Bonplan
 - [ ] Étape 2: Catalogue & recherche IA (SearchController + AnthropicService)
@@ -130,6 +132,7 @@ Quick index of other project-scoped skills to load for deeper context on a given
 - Keep the local memory system (project/feedback/reference memories) refreshed and organized in step with this file, same trigger, same cadence.
 
 ## Update Log
+- 2026-12-06: Ascend/Better Be: admin area at /admin: roles user/moderator/admin, stats (sign-ups, daily/weekly/monthly active, retention, feature use, sources), users list + suspend/delete/roles (counts only, never user content: his choice), messages to user groups in the app and by email (motivation templates, planned sends), XP events with prizes and automatic winners, tracked ?ref= links for Instagram etc. + personal invite links, audit log. V6 migration. Tested end to end, not committed.
 - 2026-11-29: Installed **Strix** 1.7.0 (usestrix, AI pentest agents, PyPI `strix-agent`) in venv `~/.local/strix-venv`, launcher `~/.local/bin/strix.cmd`; added `C:\Users\hayou\.local\bin` to user PATH. To run it: Docker Desktop started + `STRIX_LLM` + `LLM_API_KEY` (none set yet). Goal: pentest his AI-built apps, then fix findings.
 - 2026-11-29: Installed NVIDIA's `skill-inspector` skill (SkillSpector repo, commit aadffa3) in `~/.claude/skills/skill-inspector/`; read before install: one SKILL.md, instructions only. `skillspector` Python CLI not installed yet.
 - 2026-11-16 (night): Raffaella: brand promo film "Sempre Bella" (30 s, modelled on the Dior Skin Essentials ad), built in code with HyperFrames from his own rushes (déo crème, Hermosa SPF 50, Glisse d'Or) cropped above their burned-in Arabic subtitles + embossed crest pattern, French text, silent (he adds music on Instagram). 9:16 and 16:9 MP4s in `Bureau/Raffaella/Video promo brand/`, rules in `BRAND-RULES.md`. Next: a video promoting the web app features.
